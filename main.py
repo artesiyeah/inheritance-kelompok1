@@ -14,7 +14,7 @@ anjing1 = AnjingPenjaga(
     "Rocky",
     5,
     12,
-    "Andi",
+    "Nao",
     5,
     "Tinggi"
 )
@@ -33,14 +33,14 @@ print("\n====================\n")
 
 # Membuat objek tenaga medis
 dokter1 = DokterSpesialis(
-    "Dr. Sinta",
+    "Dr. Ares",
     "D001",
     "Senior",
     "Bedah Hewan"
 )
 
 perawat1 = PerawatGrooming(
-    "Rina",
+    "Nurul",
     "P010",
     "08.00 - 16.00",
     "Grooming Premium"
