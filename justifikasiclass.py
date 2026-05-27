@@ -8,7 +8,7 @@ class Hewan:
     def tampil_info(self):
         print("Nama:", self.nama)
         print("Usia:", self.usia)
-        print("Berat:", self.berat)
+        print("Berat: {} kg".format(self.berat))
         print("Pemilik:", self.pemilik)
 
     def hitung_biaya(self):
